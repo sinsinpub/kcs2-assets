@@ -1,5 +1,5 @@
 /**
- * main.js 6.3.7.0 patched with defineModule and registerModules
+ * main.js 6.3.7.1 patched with defineModule and registerModules
  *
  * Licence unknown, available at http://203.104.209.71/kcs2/js/main.js
  */
@@ -96598,13 +96598,13 @@ global.registerModules = e => {
             const _zn2 = null;
             this._model = _zn1;
             const _zn3 = _zm8.default.model.slot.getMst(_zn1.slot_id);
-            this._box_bg_selected.texture = _zm6.REVAMP_BOX.getTexture(this.getTexture_no_selected_bg(_zn1.sp_type)), this._slotitem_name.text = _zn3.name, this._slotTypeItemIcon.texture = _zmh.COMMON_ICON_WEAPON.getTextureFromMstID(_zn3.iconType), this._slotItemIcon.texture = PIXI.Texture.fromImage(_zmi.SlotLoader.getPath(_zn1.slot_id, 'item_on')), this._limit_txt.alpha = _zn1.max_level > -1 ? 1 : 0, this._material_box.initialize(_zn1);
+            this._box_bg_selected.texture = _zm6.REVAMP_BOX.getTexture(this.getTexture_no_selected_bg(_zn1.sp_type)), this._slotitem_name.text = _zn3.name, this._slotTypeItemIcon.texture = _zmh.COMMON_ICON_WEAPON.getTextureFromMstID(_zn3.iconType), this._slotItemIcon.texture = PIXI.Texture.fromImage(_zmi.SlotLoader.getPath(_zn1.slot_id, 'item_on')), this._material_box.initialize(_zn1);
           } update() {
             const _zn4 = null,
               _zn5 = _zme.RevampUtils.getRevampableItems(this._model.slot_id).items,
               _zn6 = _zn5.length,
               _zn7 = _zn5.filter(_zn8 => _zn8 && (null == _zn8 ? void 0 : _zn8.level) > 0).length;
-            _zn6 > 0 ? (this._btn_select.texture = _zm6.REVAMP_BOX.getTexture(13), this._activate()) : (this._btn_select.texture = _zm6.REVAMP_BOX.getTexture(14), this._deactivate()), _zn7 > 0 ? (this._btn_reset.texture = _zm6.REVAMP_BOX.getTexture(11), this._triangle.alpha = 1) : (this._btn_reset.texture = _zm6.REVAMP_BOX.getTexture(12), this._triangle.alpha = 0);
+            _zn6 > 0 ? (this._btn_select.texture = _zm6.REVAMP_BOX.getTexture(13), this._limit_txt.alpha = this._model.max_level > -1 ? 1 : 0, this._activate()) : (this._btn_select.texture = _zm6.REVAMP_BOX.getTexture(14), this._limit_txt.alpha = 0, this._deactivate()), _zn7 > 0 ? (this._btn_reset.texture = _zm6.REVAMP_BOX.getTexture(11), this._triangle.alpha = 1) : (this._btn_reset.texture = _zm6.REVAMP_BOX.getTexture(12), this._triangle.alpha = 0);
           } deactivate() {
             const _zn9 = null;
             this._deactivate();
