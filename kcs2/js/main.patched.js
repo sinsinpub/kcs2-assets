@@ -1,5 +1,5 @@
 /**
- * main.js 6.3.8.0 patched with defineModule and registerModules
+ * main.js 6.3.8.1 patched with defineModule and registerModules
  *
  * Licence unknown, available at http://203.104.209.71/kcs2/js/main.js
  */
@@ -51439,7 +51439,7 @@ global.registerModules = e => {
           const _irk = null,
             _irl = new _irm.SlotItemEffectModel(),
             _irn = _irj.haveSlotLevelNumOver(573);
-          return 651 != _irj.ship_id && 656 != _irj.ship_id && 961 != _irj.ship_id && 1035 != _irj.ship_id && 1040 != _irj.ship_id && 979 != _irj.ship_id && 1071 != _irj.ship_id || (_irl.houg += 2, _irl.houm += 3, _irl.kaih += 3, _irn[7] >= 1 && (_irl.kaih += 1), _irn[8] >= 1 && (_irl.houm += 1), _irn[9] >= 1 && (_irl.houg += 1), _irn[10] >= 1 && (_irl.houm += 1)), _irl;
+          return 651 == _irj.ship_id || 656 == _irj.ship_id || 961 == _irj.ship_id || 1035 == _irj.ship_id || 1040 == _irj.ship_id || 979 == _irj.ship_id || 1071 == _irj.ship_id ? (_irl.houg += 2, _irl.houm += 3, _irl.kaih += 3, _irn[7] >= 1 && (_irl.kaih += 1), _irn[8] >= 1 && (_irl.houm += 1), _irn[9] >= 1 && (_irl.houg += 1), _irn[10] >= 1 && (_irl.houm += 1)) : 753 != _irj.ship_id && 750 != _irj.ship_id && 751 != _irj.ship_id && 752 != _irj.ship_id || (_irl.houg += 1, _irl.houm += 2, _irl.kaih += 3, _irn[3] >= 1 && (_irl.houm += 1), _irn[4] >= 1 && (_irl.houg += 1), _irn[7] >= 1 && (_irl.kaih += 1), _irn[8] >= 1 && (_irl.houm += 1), _irn[9] >= 1 && (_irl.houg += 1), _irn[10] >= 1 && (_irl.houm += 1)), _irl;
         };
         const _irm = _irh(32903);
       },
