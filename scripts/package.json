@@ -1,0 +1,22 @@
+{
+  "name": "kcs2-assets-scripts",
+  "private": true,
+  "description": "Decompile main.js, check KC3Kai GearBonus.js against it, and compare bonus sources",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "decompile": "node main-decompile.js",
+    "gearbonus": "node gearbonus.js",
+    "compare": "node compare.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@babel/generator": "^8.1.9",
+    "@babel/parser": "^8.1.9",
+    "@babel/traverse": "^8.1.8",
+    "@babel/types": "^8.1.8",
+    "@wakaru/unminify": "^0.2.2",
+    "js-beautify": "^1.10.3"
+  }
+}

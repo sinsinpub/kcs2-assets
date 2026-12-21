@@ -1,0 +1,24 @@
+		explicitStatsBonusGears: function(){
+			return {
+			"9001": {
+				count: 0,
+				byShip: [
+					{
+						ids: [10, 20],
+						multiple: { "houg": 1 },
+					},
+					{
+						ids: [20, 30],
+						multiple: { "houk": 1 },
+					},
+				],
+			},
+			"9002": {
+				count: 0,
+				byShip: {
+					ids: [20],
+					multiple: { "houg": 1 },
+				},
+			},
+			};
+		},

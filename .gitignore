@@ -10,3 +10,7 @@ typings/
 *~
 kcs2/js/main.js
 api_start2
+
+docs/
+logs/
+public/
